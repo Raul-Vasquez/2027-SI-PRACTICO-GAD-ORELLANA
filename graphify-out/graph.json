@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "project": "2027-SI-PRACTICO-GAD-ORELLANA",
+  "nodes": [
+    {"id":"guia","label":"Guía de Prácticas #01","type":"document"},
+    {"id":"gadmfo","label":"GAD Municipal Francisco de Orellana","type":"organization"},
+    {"id":"lotaip","label":"Portal LOTAIP y fuentes oficiales","type":"source"},
+    {"id":"activos","label":"Activos CIA","type":"analysis"},
+    {"id":"riesgos","label":"Matriz de riesgos","type":"analysis"},
+    {"id":"web","label":"Seguridad web","type":"control"},
+    {"id":"db","label":"Seguridad de base de datos","type":"control"},
+    {"id":"red","label":"LAN y Wi-Fi","type":"control"},
+    {"id":"propuesta","label":"Propuesta integral","type":"deliverable"}
+  ],
+  "edges": [
+    ["guia","activos"],["guia","riesgos"],["guia","web"],["guia","db"],["guia","red"],["guia","propuesta"],
+    ["gadmfo","lotaip"],["lotaip","activos"],["activos","riesgos"],["riesgos","web"],["riesgos","db"],["riesgos","red"],["web","propuesta"],["db","propuesta"],["red","propuesta"]
+  ]
+}

@@ -1,0 +1,5 @@
+#!/bin/sh
+# Hook de referencia para actualizar la memoria. Requiere graphify instalado.
+if command -v graphify >/dev/null 2>&1; then
+  graphify build >/dev/null 2>&1 || true
+fi

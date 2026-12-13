@@ -1,0 +1,39 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 447 >>
+stream
+BT
+/F1 18 Tf
+72 720 Td
+(BORRADOR - PDF PREVIO - ENTREGA 1) Tj
+/F1 12 Tf
+0 -32 Td
+(Seguridad Informatica - GAD Municipal de Francisco de Orellana) Tj
+0 -24 Td
+(Secciones 1, 2 y 3: contexto, activos, normativa y riesgos.) Tj
+0 -24 Td
+(Lectura publica pasiva. Sin escaneos ni pruebas contra sistemas reales.) Tj
+0 -36 Td
+(El informe completo y editable se encuentra en informe-entrega-01.md.) Tj
+0 -24 Td
+(Este PDF es un avance para revision academica, no una entrega definitiva.) Tj
+0 -36 Td
+(Fuentes: orellana.gob.ec, LOTAIP, EGSI, LOPDP, COOTAD, NIST y CIS.) Tj
+ET
+endstream
+endobj
+trailer
+<< /Root 1 0 R >>
+%%EOF
