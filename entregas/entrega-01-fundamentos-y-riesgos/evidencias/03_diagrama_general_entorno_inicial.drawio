@@ -1,0 +1,26 @@
+<mxfile host="app.diagrams.net" modified="2026-12-16T00:00:00Z">
+  <diagram id="entorno-inicial" name="Entorno inicial">
+    <mxGraphModel dx="1100" dy="700" grid="1" page="1" pageWidth="1169" pageHeight="827">
+      <root>
+        <mxCell id="0"/><mxCell id="1" parent="0"/>
+        <mxCell id="2" value="Ciudadanía / áreas&#xa;🟢 / 🟢🟣" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="40" y="150" width="160" height="70" as="geometry"/></mxCell>
+        <mxCell id="3" value="Internet público 🟢" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="240" y="150" width="150" height="70" as="geometry"/></mxCell>
+        <mxCell id="4" value="Portal institucional 🟢" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;" vertex="1" parent="1"><mxGeometry x="440" y="100" width="180" height="60" as="geometry"/></mxCell>
+        <mxCell id="5" value="Trámites / formularios 🟢🟣" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="440" y="210" width="180" height="60" as="geometry"/></mxCell>
+        <mxCell id="6" value="LAN / Wi-Fi 🟣&#xa;controles no confirmados" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;" vertex="1" parent="1"><mxGeometry x="240" y="330" width="180" height="80" as="geometry"/></mxCell>
+        <mxCell id="7" value="Firewall / MFA 🟣&#xa;no existen o no confirmados" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;" vertex="1" parent="1"><mxGeometry x="470" y="330" width="180" height="80" as="geometry"/></mxCell>
+        <mxCell id="8" value="Servidores / aplicaciones 🟣" style="shape=cylinder3;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="700" y="210" width="180" height="90" as="geometry"/></mxCell>
+        <mxCell id="9" value="Bases de datos 🟣" style="shape=cylinder3;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="930" y="210" width="150" height="90" as="geometry"/></mxCell>
+        <mxCell id="10" value="Respaldos / logs 🟣" style="shape=cylinder3;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="930" y="360" width="150" height="90" as="geometry"/></mxCell>
+        <mxCell id="11" value="" style="endArrow=block;" edge="1" parent="1" source="2" target="3"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="12" value="" style="endArrow=block;" edge="1" parent="1" source="3" target="4"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="13" value="" style="endArrow=block;" edge="1" parent="1" source="3" target="5"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="14" value="" style="endArrow=block;" edge="1" parent="1" source="6" target="7"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="15" value="" style="endArrow=block;" edge="1" parent="1" source="7" target="8"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="16" value="" style="endArrow=block;" edge="1" parent="1" source="8" target="9"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="17" value="" style="endArrow=block;" edge="1" parent="1" source="8" target="10"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="18" value="Modelo académico, no representa la red real" style="text;html=1;strokeColor=none;" vertex="1" parent="1"><mxGeometry x="40" y="470" width="500" height="30" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
