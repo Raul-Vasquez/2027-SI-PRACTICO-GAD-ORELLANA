@@ -22,6 +22,7 @@ Semanas 1–6. Cubre las secciones 1, 2 y 3 de la guía: caracterización del GA
 | evidencias | [05_registro_procedencia_datos.md](evidencias/05_registro_procedencia_datos.md) | Datos públicos y generados |
 | presentacion | [DIAPOSITIVAS_AVANCE_01.md](presentacion/DIAPOSITIVAS_AVANCE_01.md) | Fuente editable Marp con tema, tarjetas y gráficos vectoriales |
 | presentacion | [DIAPOSITIVAS_AVANCE_01.pdf](presentacion/DIAPOSITIVAS_AVANCE_01.pdf) | Deck vectorial 16:9 de 10 diapositivas |
+| presentacion | [DIAPOSITIVAS_AVANCE_01.pptx](presentacion/DIAPOSITIVAS_AVANCE_01.pptx) | Presentación editable de PowerPoint 16:9 |
 | guion-video | [GUION_EXPOSICION_AVANCE_01.md](guion-video/GUION_EXPOSICION_AVANCE_01.md) | Guion cronometrado de 5–7 minutos |
 
 ## Convención de datos
