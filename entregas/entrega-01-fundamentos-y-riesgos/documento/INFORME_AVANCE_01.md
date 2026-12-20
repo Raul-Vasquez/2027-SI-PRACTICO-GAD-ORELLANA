@@ -8,8 +8,8 @@
 | Institución | Universidad Estatal Amazónica |
 | Asignatura | Seguridad Informática · UEA-L-UFPTI-015 |
 | Organización de estudio | Gobierno Autónomo Descentralizado Municipal Francisco de Orellana (GADMFO) |
-| Estudiante(s) | Completar antes de entregar |
-| Docente | Completar antes de entregar |
+| Estudiante(s) | • Raul Salomon Vasquez Lascano<br>• JOHANNA LIZETH VILLEGAS TOAPANTA |
+| Docente | Ing. Edwin Gustavo Fernández Sánchez, Mgs. |
 | Modalidad | Investigación documental pública y pasiva |
 | Periodo | 2026 |
 | Fecha de elaboración | 16 de diciembre de 2026 |
@@ -66,10 +66,10 @@ El procedimiento comprendió la revisión de fuentes oficiales, el registro de s
 
 | Marca | Categoría | Criterio de uso |
 |---|---|---|
-| Público | Público verificado | Información visible en una página o documento oficial citado. |
-| Generado | Generado | Supuesto académico conservador, no confirmado por la institución. |
-| Mixto | Mixto | Existencia o función pública con configuración o detalle modelado. |
-| Analista | Juicio del analista | Valoración de criticidad, probabilidad, impacto o prioridad. |
+| 🟢 | Público verificado | Información visible en una página o documento oficial citado. |
+| 🟣 | Generado | Supuesto académico conservador, no confirmado por la institución. |
+| 🟢🟣 | Mixto | Existencia o función pública con configuración o detalle modelado. |
+| ⚪ | Juicio del analista | Valoración de criticidad, probabilidad, impacto o prioridad. |
 
 *Nota.* La marca de procedencia califica las afirmaciones del estudio; no constituye una certificación institucional.
 
@@ -101,19 +101,19 @@ El inventario integra activos observables y activos hipotéticos necesarios para
 
 | ID | Categoría | Activo | Propietario funcional | C | I | D | Total | Criticidad | Justificación breve | Origen |
 |---|---|---|---|---:|---:|---:|---:|---|---|---|
-| ACT-01 | Aplicación web | Portal institucional | Por confirmar | 2 | 3 | 3 | 8 | Crítica | La alteración o indisponibilidad afecta información y acceso ciudadano. | Mixto |
-| ACT-02 | Información | Publicaciones LOTAIP | Por confirmar | 2 | 3 | 3 | 8 | Crítica | Requieren autenticidad, integridad y publicación oportuna. | Mixto |
-| ACT-03 | Información | Resoluciones y gaceta municipal | Por confirmar | 2 | 3 | 3 | 8 | Crítica | Una alteración puede afectar la confiabilidad documental. | Mixto |
-| ACT-04 | Aplicación web | Formularios y trámites | Por confirmar | 3 | 3 | 3 | 9 | Crítica | Puede procesar solicitudes y datos personales. | Mixto |
-| ACT-05 | Información sensible | Expedientes y datos de trámites | Por confirmar | 3 | 3 | 3 | 9 | Crítica | La divulgación o pérdida afecta privacidad y operación. | Mixto |
-| ACT-06 | Autenticación | Cuentas institucionales | Por confirmar | 3 | 3 | 3 | 9 | Crítica | Su compromiso puede habilitar accesos o cambios no autorizados. | Generado |
-| ACT-07 | Servidores y bases de datos | Aplicaciones y datos municipales | Por confirmar | 3 | 3 | 3 | 9 | Crítica | Soporte tecnológico hipotético de procesos municipales. | Generado |
-| ACT-08 | LAN y Wi-Fi | Conectividad de oficinas | Por confirmar | 2 | 2 | 3 | 7 | Alta | Una falla o acceso indebido puede afectar la operación. | Generado |
-| ACT-09 | Respaldo | Copias y registros de restauración | Por confirmar | 3 | 3 | 3 | 9 | Crítica | Permiten recuperar información ante pérdida o ransomware. | Generado |
-| ACT-10 | Dispositivo móvil | Equipos móviles institucionales | Por confirmar | 2 | 2 | 2 | 6 | Alta | Podrían dar acceso a cuentas o datos institucionales. | Generado |
-| ACT-11 | Nube | Servicios y almacenamiento externos | Por confirmar | 3 | 3 | 3 | 9 | Crítica | Requieren control de acceso, disponibilidad y terceros. | Generado |
-| ACT-12 | Personas | Funcionarios, ciudadanía y terceros autorizados | Por confirmar | 2 | 2 | 2 | 6 | Alta | Las acciones humanas inciden en publicación y atención. | Mixto |
-| ACT-13 | Equipos | Computadoras y periféricos de usuario | Por confirmar | 2 | 2 | 3 | 7 | Alta | Son puntos de acceso a cuentas y servicios. | Generado |
+| ACT-01 | Aplicación web | Portal institucional | Por confirmar | 2 | 3 | 3 | 8 | Crítica | La alteración o indisponibilidad afecta información y acceso ciudadano. | 🟢🟣 |
+| ACT-02 | Información | Publicaciones LOTAIP | Por confirmar | 2 | 3 | 3 | 8 | Crítica | Requieren autenticidad, integridad y publicación oportuna. | 🟢🟣 |
+| ACT-03 | Información | Resoluciones y gaceta municipal | Por confirmar | 2 | 3 | 3 | 8 | Crítica | Una alteración puede afectar la confiabilidad documental. | 🟢🟣 |
+| ACT-04 | Aplicación web | Formularios y trámites | Por confirmar | 3 | 3 | 3 | 9 | Crítica | Puede procesar solicitudes y datos personales. | 🟢🟣 |
+| ACT-05 | Información sensible | Expedientes y datos de trámites | Por confirmar | 3 | 3 | 3 | 9 | Crítica | La divulgación o pérdida afecta privacidad y operación. | 🟢🟣 |
+| ACT-06 | Autenticación | Cuentas institucionales | Por confirmar | 3 | 3 | 3 | 9 | Crítica | Su compromiso puede habilitar accesos o cambios no autorizados. | 🟣 |
+| ACT-07 | Servidores y bases de datos | Aplicaciones y datos municipales | Por confirmar | 3 | 3 | 3 | 9 | Crítica | Soporte tecnológico hipotético de procesos municipales. | 🟣 |
+| ACT-08 | LAN y Wi-Fi | Conectividad de oficinas | Por confirmar | 2 | 2 | 3 | 7 | Alta | Una falla o acceso indebido puede afectar la operación. | 🟣 |
+| ACT-09 | Respaldo | Copias y registros de restauración | Por confirmar | 3 | 3 | 3 | 9 | Crítica | Permiten recuperar información ante pérdida o ransomware. | 🟣 |
+| ACT-10 | Dispositivo móvil | Equipos móviles institucionales | Por confirmar | 2 | 2 | 2 | 6 | Alta | Podrían dar acceso a cuentas o datos institucionales. | 🟣 |
+| ACT-11 | Nube | Servicios y almacenamiento externos | Por confirmar | 3 | 3 | 3 | 9 | Crítica | Requieren control de acceso, disponibilidad y terceros. | 🟣 |
+| ACT-12 | Personas | Funcionarios, ciudadanía y terceros autorizados | Por confirmar | 2 | 2 | 2 | 6 | Alta | Las acciones humanas inciden en publicación y atención. | 🟢🟣 |
+| ACT-13 | Equipos | Computadoras y periféricos de usuario | Por confirmar | 2 | 2 | 3 | 7 | Alta | Son puntos de acceso a cuentas y servicios. | 🟣 |
 
 *Nota.* C = confidencialidad; I = integridad; D = disponibilidad. Las puntuaciones y propietarios son valoraciones académicas pendientes de validación. “Mixto” indica que la función es pública, mientras que su configuración técnica no está confirmada.
 
@@ -267,21 +267,20 @@ La matriz reúne catorce escenarios. La probabilidad asignada aumenta cuando la 
 
 | ID | Activo | Amenaza | Debilidad hipotética | P | I | NR | Nivel | Tratamiento propuesto | Plazo | Origen |
 |---|---|---|---|---:|---:|---:|---|---|---|---|
-| R-01 | ACT-06 | Phishing | MFA ausente o débil. | 4 | 5 | 20 | Crítico | Mitigar: MFA, recuperación segura y capacitación. | 0–30 días | Generado |
-| R-02 | ACT-04/07 | Ransomware | Copias insuficientes o no probadas. | 4 | 5 | 20 | Crítico | Mitigar: copias protegidas y restauración probada. | 0–30 días | Generado |
-| R-03 | ACT-05 | Exposición de datos | Permisos amplios o minimización insuficiente. | 3 | 5 | 15 | Alto | Mitigar: RBAC, cifrado y minimización. | 0–30 días | Generado |
-| R-04 | ACT-02 | Alteración de LOTAIP | Revisión previa no documentada. | 3 | 5 | 15 | Alto | Mitigar: doble aprobación y versionado. | 0–30 días | Mixto |
-| R-05 | ACT-03 | Pérdida o corrupción | Respaldo no probado. | 3 | 5 | 15 | Alto | Mitigar: copias protegidas y pruebas. | 0–30 días | Generado |
-| R-06 | ACT-08 | Acceso Wi-Fi no autorizado | Red plana o autenticación débil. | 3 | 4 | 12 | Alto | Mitigar: segmentación y acceso reforzado. | 1–3 meses | Generado |
-| R-07 | ACT-07 | Configuración insegura | Valores por defecto o servicios innecesarios. | 3 | 4 | 12 | Alto | Evitar: línea base segura y deshabilitar lo innecesario. | 1–3 meses | Generado |
-| R-08 | ACT-01 | Indisponibilidad web | Continuidad y monitoreo no confirmados. | 3 | 4 | 12 | Alto | Mitigar: alertas y recuperación planificada. | 1–3 meses | Mixto |
-| R-09 | ACT-07 | Ataque a aplicación o base de datos | Validación o separación insuficientes. | 3 | 4 | 12 | Alto | Mitigar: diseño seguro y pruebas en laboratorio autorizado. | 1–3 meses | Generado |
-| R-10 | ACT-11 | Compromiso de proveedor o nube | Accesos y requisitos no documentados. | 2 | 5 | 10 | Alto | Mitigar/transferir: evaluación y cláusulas de seguridad. | 1–3 meses | Generado |
-| R-11 | ACT-12 | Error humano | Capacitación o doble control insuficientes. | 4 | 3 | 12 | Alto | Mitigar: formación y listas de verificación. | 0–30 días | Generado |
-| R-12 | ACT-05 | Divulgación indebida | Confusión entre información pública y dato personal. | 3 | 5 | 15 | Alto | Evitar: revisión de publicación y anonimización. | 0–30 días | Mixto |
-| R-13 | ACT-09 | Falta de trazabilidad | Registros incompletos o sin revisión. | 3 | 4 | 12 | Alto | Mitigar: centralización y revisión de registros. | 1–3 meses | Generado |
-| R-14 | ACT-10 | Pérdida o robo de dispositivo | Bloqueo, cifrado o borrado no confirmados. | 2 | 4 | 8 | Moderado | Mitigar: bloqueo, cifrado y procedimiento de reporte. | 3–6 meses | Generado |
-
+| R-01 | ACT-06 | Phishing | MFA ausente o débil. | 4 | 5 | 20 | Crítico | Mitigar: MFA, recuperación segura y capacitación. | 0–30 días | 🟣 |
+| R-02 | ACT-04/07 | Ransomware | Copias insuficientes o no probadas. | 4 | 5 | 20 | Crítico | Mitigar: copias protegidas y restauración probada. | 0–30 días | 🟣 |
+| R-03 | ACT-05 | Exposición de datos | Permisos amplios o minimización insuficiente. | 3 | 5 | 15 | Alto | Mitigar: RBAC, cifrado y minimización. | 0–30 días | 🟣 |
+| R-04 | ACT-02 | Alteración de LOTAIP | Revisión previa no documentada. | 3 | 5 | 15 | Alto | Mitigar: doble aprobación y versionado. | 0–30 días | 🟢🟣 |
+| R-05 | ACT-03 | Pérdida o corrupción | Respaldo no probado. | 3 | 5 | 15 | Alto | Mitigar: copias protegidas y pruebas. | 0–30 días | 🟣 |
+| R-06 | ACT-08 | Acceso Wi-Fi no autorizado | Red plana o autenticación débil. | 3 | 4 | 12 | Alto | Mitigar: segmentación y acceso reforzado. | 1–3 meses | 🟣 |
+| R-07 | ACT-07 | Configuración insegura | Valores por defecto o servicios innecesarios. | 3 | 4 | 12 | Alto | Evitar: línea base segura y deshabilitar lo innecesario. | 1–3 meses | 🟣 |
+| R-08 | ACT-01 | Indisponibilidad web | Continuidad y monitoreo no confirmados. | 3 | 4 | 12 | Alto | Mitigar: alertas y recuperación planificada. | 1–3 meses | 🟢🟣 |
+| R-09 | ACT-07 | Ataque a aplicación o base de datos | Validación o separación insuficientes. | 3 | 4 | 12 | Alto | Mitigar: diseño seguro y pruebas en laboratorio autorizado. | 1–3 meses | 🟣 |
+| R-10 | ACT-11 | Compromiso de proveedor o nube | Accesos y requisitos no documentados. | 2 | 5 | 10 | Alto | Mitigar/transferir: evaluación y cláusulas de seguridad. | 1–3 meses | 🟣 |
+| R-11 | ACT-12 | Error humano | Capacitación o doble control insuficientes. | 4 | 3 | 12 | Alto | Mitigar: formación y listas de verificación. | 0–30 días | 🟣 |
+| R-12 | ACT-05 | Divulgación indebida | Confusión entre información pública y dato personal. | 3 | 5 | 15 | Alto | Evitar: revisión de publicación y anonimización. | 0–30 días | 🟢🟣 |
+| R-13 | ACT-09 | Falta de trazabilidad | Registros incompletos o sin revisión. | 3 | 4 | 12 | Alto | Mitigar: centralización y revisión de registros. | 1–3 meses | 🟣 |
+| R-14 | ACT-10 | Pérdida o robo de dispositivo | Bloqueo, cifrado o borrado no confirmados. | 2 | 4 | 8 | Moderado | Mitigar: bloqueo, cifrado y procedimiento de reporte. | 3–6 meses | 🟣 |
 *Nota.* NR = P × I; RBAC = control de acceso basado en roles. La tabla describe riesgos inherentes del escenario modelado, no vulnerabilidades confirmadas. La decisión final de tratamiento compete a los responsables institucionales.
 
 ### 5.4 Priorización de riesgos críticos
@@ -357,3 +356,5 @@ Pascoe, C., Quinn, S., & Scarfone, K. (2024). *The NIST Cybersecurity Framework 
 - [Registro de procedencia de datos](../evidencias/05_registro_procedencia_datos.md)
 - [Presentación](../presentacion/DIAPOSITIVAS_AVANCE_01.md)
 - [Guion de exposición](../guion-video/GUION_EXPOSICION_AVANCE_01.md)
+- [Video 1: Reunión con VASQUEZ LASCANO RAUL SALOMON](https://ueaeduec-my.sharepoint.com/:v:/r/personal/rs_vasquezl_uea_edu_ec/_layouts/15/stream.aspx?id=%2Fpersonal%2Frs_vasquezl_uea_edu_ec%2FDocuments%2FGrabaciones%2FReuni%C3%B3n%20con%20VASQUEZ%20LASCANO%20RAUL%20SALOMON-20261219_162338-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4&share=cQpqgVMJKW04TK60BFTPr36SEgUDWcY5QKOOabfAwioYwqxDDQ&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
+- [Video 2: Reunión en General](https://ueaeduec.sharepoint.com/:v:/r/sites/exposicinSeguridadInformtica/_layouts/15/stream.aspx?id=%2Fsites%2FexposicinSeguridadInformtica%2FDocumentos%20compartidos%2FGeneral%2FRecordings%2FReuni%C3%B3n%20en%20General%2D20261220%5F101554%2DGrabaci%C3%B3n%20de%20la%20reuni%C3%B3n%2Emp4&share=cQoeSfr%2DGPQpRo0QBBRPNOCHEgUBi7pgRIVg%5FAmyw%5Fv%5FrnoY1A.)
